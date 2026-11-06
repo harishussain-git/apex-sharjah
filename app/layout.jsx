@@ -45,6 +45,9 @@ export const metadata = {
   icons: SITE_ICONS,
   verification: {
     google: GOOGLE_SITE_VERIFICATION,
+    other: {
+      "facebook-domain-verification": "z3y1w3avyyh1q1rt4ge90cjcs69obt",
+    },
   },
 }
 
