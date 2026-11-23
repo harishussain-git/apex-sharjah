@@ -28,7 +28,7 @@ const cards = [
     href: "/contact#faqs",
   },
   {
-    title: "Admissions\nOpen for 2026–27",
+    title: "Admissions\nOpen for 2027–28",
     text: "Join a community that nurtures curiosity, creativity, and character. Limited seats available across all grades.",
     icon: PiGraduationCap,
     iconWrap: "bg-white/16 text-white",

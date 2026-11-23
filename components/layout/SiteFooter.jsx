@@ -1,7 +1,26 @@
 import Image from "next/image"
 import Link from "next/link"
+import { FaFacebookF, FaInstagram, FaLinkedinIn } from "react-icons/fa6"
 import { PiArrowUpRight, PiMapPin, PiPhone } from "react-icons/pi"
 import { CONTACT_PHONE, CONTACT_PHONE_HREF } from "@/lib/contactDetails"
+
+const socialLinks = [
+  {
+    label: "Instagram",
+    href: "https://www.instagram.com/apexvisionmodelschool/",
+    Icon: FaInstagram,
+  },
+  {
+    label: "LinkedIn",
+    href: "https://www.linkedin.com/company/apexvisionmodelschool/",
+    Icon: FaLinkedinIn,
+  },
+  {
+    label: "Facebook",
+    href: "https://www.facebook.com/apexvisionmodelschool",
+    Icon: FaFacebookF,
+  },
+]
 
 const footerLinks = [
   {
@@ -57,6 +76,24 @@ export default function SiteFooter() {
               <span>Book Admission</span>
               <PiArrowUpRight aria-hidden="true" className="text-base" />
             </Link>
+
+            <nav aria-label="Social media" className="mt-8">
+              <p className="text-eyebrow text-white/55">Follow us</p>
+              <div className="mt-3 flex items-center gap-3">
+                {socialLinks.map(({ label, href, Icon }) => (
+                  <a
+                    key={label}
+                    href={href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`Follow Apex Vision Model School on ${label}`}
+                    className="flex h-10 w-10 items-center justify-center rounded-full border border-white/15 text-white/75 transition hover:border-white/35 hover:bg-white/10 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+                  >
+                    <Icon aria-hidden="true" className="text-base" />
+                  </a>
+                ))}
+              </div>
+            </nav>
           </div>
 
           <div className="space-y-4">
