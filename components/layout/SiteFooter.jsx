@@ -40,6 +40,7 @@ const footerLinks = [
       { label: "School Fees", href: "/school-fees" },
       { label: "Mandatory Disclosure", href: "/mandatory-disclosure" },
       { label: "Contact", href: "/contact" },
+      { label: "Career", href: "/career" },
     ],
   },
 ]
@@ -76,24 +77,6 @@ export default function SiteFooter() {
               <span>Book Admission</span>
               <PiArrowUpRight aria-hidden="true" className="text-base" />
             </Link>
-
-            <nav aria-label="Social media" className="mt-8">
-              <p className="text-eyebrow text-white/55">Follow us</p>
-              <div className="mt-3 flex items-center gap-3">
-                {socialLinks.map(({ label, href, Icon }) => (
-                  <a
-                    key={label}
-                    href={href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label={`Follow Apex Vision Model School on ${label}`}
-                    className="flex h-10 w-10 items-center justify-center rounded-full border border-white/15 text-white/75 transition hover:border-white/35 hover:bg-white/10 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
-                  >
-                    <Icon aria-hidden="true" className="text-base" />
-                  </a>
-                ))}
-              </div>
-            </nav>
           </div>
 
           <div className="space-y-4">
@@ -137,8 +120,24 @@ export default function SiteFooter() {
           ))}
         </div>
 
-        <div className="pt-5 text-sm text-white/45">
+        <div className="flex flex-col-reverse items-center gap-4 pt-5 text-center text-sm text-white/45 md:flex-row md:justify-between md:text-left">
           <p>&copy; 2026 Apex Vision Model School. All rights reserved.</p>
+
+          <nav aria-label="Social media" className="flex items-center gap-3">
+            <span className="text-white/55">Follow us</span>
+            {socialLinks.map(({ label, href, Icon }) => (
+              <a
+                key={label}
+                href={href}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`Follow Apex Vision Model School on ${label}`}
+                className="flex h-10 w-10 items-center justify-center rounded-full border border-white/15 text-white/75 transition hover:border-white/35 hover:bg-white/10 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+              >
+                <Icon aria-hidden="true" className="text-base" />
+              </a>
+            ))}
+          </nav>
         </div>
       </div>
     </footer>

@@ -20,6 +20,7 @@ const menuItems = [
   },
   { label: "School Fees", href: "/school-fees" },
   { label: "Mandatory Disclosure", href: "/mandatory-disclosure" },
+  { label: "Career", href: "/career" },
   { label: "Contact Us", href: "/contact" },
 ]
 
@@ -150,7 +151,7 @@ export default function SiteMenu() {
                       target={item.newTab ? "_blank" : undefined}
                       rel={item.newTab ? "noopener noreferrer" : undefined}
                       onClick={() => setOpen(false)}
-                      className="group inline-flex font-accent text-[clamp(3.15rem,14vw,5.75rem)] font-medium uppercase leading-[0.9]  text-black transition hover:text-[#343195] md:text-[clamp(3.75rem,4.2vw,4.6rem)]"
+                      className="group inline-flex font-accent text-[clamp(2.5rem,11vw,4.5rem)] font-medium uppercase leading-[0.9]  text-black transition hover:text-[#343195] md:text-[clamp(3rem,3.6vw,4rem)]"
                     >
                       <span className="relative  ">
                         {item.label}
