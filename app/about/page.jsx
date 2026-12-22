@@ -83,7 +83,7 @@ export default function AboutPage() {
         </div>
 
         <div className="mx-auto w-full max-w-7xl px-6 py-20 md:px-10 md:py-28">
-          <Reveal className="grid gap-12 lg:grid-cols-[28%_72%]">
+          <Reveal className="grid gap-12 lg:grid-cols-[minmax(0,28fr)_minmax(0,72fr)]">
             <div className="flex items-start gap-5">
               <span className="mt-2 h-3 w-3 rounded-full bg-[#081947]" />
               <p className="font-semibold">About</p>
@@ -97,7 +97,7 @@ export default function AboutPage() {
                 positive impact in the world.
               </h2>
               <p className="mt-16 max-w-3xl text-base font-semibold leading-8 text-slate-700">
-                The NIMS Group UAE is a prominent educational network established in 1980 by Dr. M.K. Kamaluddin under the Manarul Huda Trust to provide affordable, modern education to the Indian community in the United Arab Emirates.
+                The NIMS Group UAE is a prominent educational network established in 1980 by Dr. M.K. Kamaluddin.
               </p>
             </div>
           </Reveal>
@@ -132,7 +132,7 @@ export default function AboutPage() {
 
         <div className="bg-slate-50">
           <div className="mx-auto w-full max-w-7xl px-6 py-20 md:px-10 md:py-28">
-            <Reveal className="grid gap-14 lg:grid-cols-[28%_14%_58%] lg:items-start">
+            <Reveal className="grid gap-14 lg:grid-cols-[minmax(0,28fr)_minmax(0,14fr)_minmax(0,58fr)] lg:items-start">
               <div className="flex items-start gap-5">
                 <span className="mt-2 h-3 w-3 rounded-full bg-[#081947]" />
                 <p className="font-semibold">Our Vision</p>
@@ -147,7 +147,7 @@ export default function AboutPage() {
               </p>
             </Reveal>
 
-            <Reveal className="mt-24 grid gap-14 lg:grid-cols-[28%_14%_58%] lg:items-start">
+            <Reveal className="mt-24 grid gap-14 lg:grid-cols-[minmax(0,28fr)_minmax(0,14fr)_minmax(0,58fr)] lg:items-start">
               <div className="flex items-start gap-5">
                 <span className="mt-2 h-3 w-3 rounded-full bg-[#081947]" />
                 <p className="font-semibold">Our Mission</p>
