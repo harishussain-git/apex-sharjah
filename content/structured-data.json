@@ -31,13 +31,20 @@
         "addressCountry": "AE"
       },
       "areaServed": { "@type": "City", "name": "Sharjah" },
-      "contactPoint": {
-        "@type": "ContactPoint",
-        "contactType": "admissions",
-        "telephone": "+971504598701",
-        "email": "info@apexsharjah.com",
-        "availableLanguage": "English"
-      },
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "contactType": "admissions",
+          "telephone": "+971504598701",
+          "email": "info@apexsharjah.com",
+          "availableLanguage": "English"
+        },
+        {
+          "@type": "ContactPoint",
+          "contactType": "reception",
+          "telephone": "+97167484899"
+        }
+      ],
       "parentOrganization": {
         "@type": "EducationalOrganization",
         "name": "NIMS Group UAE",

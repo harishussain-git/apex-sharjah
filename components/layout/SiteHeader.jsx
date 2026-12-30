@@ -3,6 +3,7 @@
 import Image from "next/image"
 import Link from "next/link"
 import ContactDialog from "../ui/ContactDialog"
+import AdmissionLink from "./AdmissionLink"
 import SiteMenu from "./SiteMenu"
 
 export default function SiteHeader() {
@@ -32,16 +33,13 @@ export default function SiteHeader() {
             />
           </div>
 
-          {/* Desktop Book Admission */}
+          {/* Desktop Admissions */}
           <div className="hidden md:block">
-            <Link
-              href="https://bmark.nimsuae.com/bm-school/Docme-UI/online-registration?c2Nob29sX2lk=MjI="
-              target="_blank"
-              rel="noopener noreferrer"
+            <AdmissionLink
               className="inline-flex md:min-h-10 lg:min-h-12 items-center justify-center rounded-full border border-black/10 bg-[var(--color-primary-500)] md:px-5 lg:px-7 text-[clamp(0.6rem,1vw+0.5rem,0.8rem)] font-semibold text-white transition hover:cursor-pointer hover:bg-[#2a356f] hover:text-white"
             >
-              Book Admission
-            </Link>
+              Admissions
+            </AdmissionLink>
           </div>
 
           {/* Hamburger - Mobile + Desktop */}

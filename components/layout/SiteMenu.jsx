@@ -20,7 +20,8 @@ const phoneLinks = [
 const menuItems = [
   { label: "Home", href: "/" },
   { label: "About Us", href: "/about" },
-  { label: "Admission", href: "/admission" },
+  // From md up, the header's Admissions button replaces this link.
+  { label: "Admissions", href: "/admission", mobileOnly: true },
   { label: "School Fees", href: "/school-fees" },
   { label: "Mandatory Disclosure", href: "/mandatory-disclosure" },
   { label: "Career", href: "/career" },
@@ -145,7 +146,7 @@ export default function SiteMenu() {
                 {menuItems.map((item, index) => (
                   <li
                     key={item.label}
-                    className={`overflow-hidden transition-all duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] ${open ? "translate-y-0 opacity-100" : "translate-y-8 opacity-0"
+                    className={`${item.mobileOnly ? "md:hidden " : ""}overflow-hidden transition-all duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] ${open ? "translate-y-0 opacity-100" : "translate-y-8 opacity-0"
                       }`}
                     style={{ transitionDelay: open ? `${180 + index * 90}ms` : "0ms" }}
                   >

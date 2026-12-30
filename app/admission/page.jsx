@@ -172,71 +172,9 @@ export default function AdmissionPage() {
             </div>
           </section>
 
-          <section aria-labelledby="how-to-apply-heading" className="mt-14 md:mt-20">
-            <h2 id="how-to-apply-heading" className={headingClass}>
-              b) How to apply for Admission
-            </h2>
-            <div className={`mt-6 ${textClass}`}>
-              <p>Fill the Online Registration Form on the School Website.</p>
-            </div>
-            <ScrollToRegistration targetId={REGISTRATION_ID} className={`mt-6 ${buttonClass}`}>
-              To register
-              <PiArrowDown aria-hidden="true" className="size-4" />
-            </ScrollToRegistration>
-
-            <h3 className={`mt-10 ${subheadingClass}`}>Application Process:</h3>
-            <ol className="mt-5 space-y-3 rounded-[26px] bg-[#f2f5f9] p-3 text-base leading-7 text-[#52617b] sm:p-4">
-              <Step number={1}>Fill the Online Registration form.</Step>
-              <Step number={2}>
-                After submission, you will receive an auto-generated Email with a temporary
-                registration number.
-              </Step>
-              <Step
-                number={3}
-                details={
-                  <div className="mt-4 space-y-4 font-bold text-[#081947]">
-                    <p>
-                      Parents will be notified by email of the scheduled date and relevant
-                      details of the interview and/or entrance test. Admission decisions will be
-                      made based on the outcome of the assessment process.
-                    </p>
-                    <p>
-                      Parents are advised to retain the registration confirmation number for all
-                      subsequent correspondence and follow-up with the School Office.
-                    </p>
-                  </div>
-                }
-              >
-                Once the form is submitted, you may visit the school directly along with your
-                child for the admission process and confirmation.
-              </Step>
-              <Step
-                number={4}
-                details={
-                  <>
-                    <h4 className="mt-5 font-bold text-[#081947]">Documents Required:</h4>
-                    <ul className={`mt-3 ${listClass}`}>
-                      {documents.map((document) => (
-                        <li key={document}>{document}</li>
-                      ))}
-                    </ul>
-                    <p className="mt-5">
-                      Kindly scan and keep the documents ready for uploading during
-                      registration. Parents are also required to keep hard copies of the
-                      documents for submission to the school records.
-                    </p>
-                  </>
-                }
-              >
-                The following documents need to be submitted at the time of admission/shortly
-                after the admission:
-              </Step>
-            </ol>
-          </section>
-
           <section aria-labelledby="admission-criteria-heading" className="mt-14 md:mt-20">
             <h2 id="admission-criteria-heading" className={headingClass}>
-              c) Admission Criteria
+              b) Admission Criteria
             </h2>
             <div className={`mt-6 ${textClass}`}>
               <p>
@@ -297,11 +235,67 @@ export default function AdmissionPage() {
                 ))}
               </ul>
             </div>
+          </section>
 
-            <ol
-              start={5}
-              className="mt-10 space-y-3 rounded-[26px] bg-[#f2f5f9] p-3 text-base leading-7 text-[#52617b] sm:p-4"
-            >
+          <section aria-labelledby="how-to-apply-heading" className="mt-14 md:mt-20">
+            <h2 id="how-to-apply-heading" className={headingClass}>
+              c) How to apply for Admission
+            </h2>
+            <div className={`mt-6 ${textClass}`}>
+              <p>Fill the Online Registration Form on the School Website.</p>
+            </div>
+            <ScrollToRegistration targetId={REGISTRATION_ID} className={`mt-6 ${buttonClass}`}>
+              To register
+              <PiArrowDown aria-hidden="true" className="size-4" />
+            </ScrollToRegistration>
+
+            <h3 className={`mt-10 ${subheadingClass}`}>Application Process:</h3>
+            <ol className="mt-5 space-y-3 rounded-[26px] bg-[#f2f5f9] p-3 text-base leading-7 text-[#52617b] sm:p-4">
+              <Step number={1}>Fill the Online Registration form.</Step>
+              <Step number={2}>
+                After submission, you will receive an auto-generated Email with a temporary
+                registration number.
+              </Step>
+              <Step
+                number={3}
+                details={
+                  <div className="mt-4 space-y-4 font-bold text-[#081947]">
+                    <p>
+                      Parents will be notified by email of the scheduled date and relevant
+                      details of the interview and/or entrance test. Admission decisions will be
+                      made based on the outcome of the assessment process.
+                    </p>
+                    <p>
+                      Parents are advised to retain the registration confirmation number for all
+                      subsequent correspondence and follow-up with the School Office.
+                    </p>
+                  </div>
+                }
+              >
+                Once the form is submitted, you may visit the school directly along with your
+                child for the admission process and confirmation.
+              </Step>
+              <Step
+                number={4}
+                details={
+                  <>
+                    <h4 className="mt-5 font-bold text-[#081947]">Documents Required:</h4>
+                    <ul className={`mt-3 ${listClass}`}>
+                      {documents.map((document) => (
+                        <li key={document}>{document}</li>
+                      ))}
+                    </ul>
+                    <p className="mt-5">
+                      Kindly scan and keep the documents ready for uploading during
+                      registration. Parents are also required to keep hard copies of the
+                      documents for submission to the school records.
+                    </p>
+                  </>
+                }
+              >
+                The following documents need to be submitted at the time of admission/shortly
+                after the admission:
+              </Step>
               <Step number={5}>
                 If the parent opts for school transport, consent for school transport must be
                 obtained from the Transport Department of the school.
