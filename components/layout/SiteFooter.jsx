@@ -1,8 +1,13 @@
 import Image from "next/image"
 import Link from "next/link"
 import { FaFacebookF, FaInstagram, FaLinkedinIn } from "react-icons/fa6"
-import { PiArrowUpRight, PiMapPin, PiPhone } from "react-icons/pi"
-import { CONTACT_PHONE, CONTACT_PHONE_HREF } from "@/lib/contactDetails"
+import { PiMapPin, PiPhone } from "react-icons/pi"
+import {
+  CONTACT_PHONE,
+  CONTACT_PHONE_HREF,
+  RECEPTION_PHONE,
+  RECEPTION_PHONE_HREF,
+} from "@/lib/contactDetails"
 
 const socialLinks = [
   {
@@ -27,11 +32,7 @@ const footerLinks = [
     title: "Explore",
     links: [
       { label: "About School", href: "/about" },
-      {
-        label: "Admissions",
-        href: "https://bmark.nimsuae.com/bm-school/Docme-UI/online-registration?c2Nob29sX2lk=MjI=",
-        newTab: true,
-      },
+      { label: "Admissions", href: "/admission" },
     ],
   },
   {
@@ -67,16 +68,6 @@ export default function SiteFooter() {
               A modern school environment where academic strength, values,
               creativity, and confidence grow together.
             </p>
-
-            <Link
-              href="https://bmark.nimsuae.com/bm-school/Docme-UI/online-registration?c2Nob29sX2lk=MjI="
-              target="_blank"
-              rel="noopener noreferrer"
-              className="mt-6 inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/6 px-5 py-3 text-sm font-medium text-white transition hover:bg-white/10"
-            >
-              <span>Book Admission</span>
-              <PiArrowUpRight aria-hidden="true" className="text-base" />
-            </Link>
           </div>
 
           <div className="space-y-4">
@@ -96,6 +87,12 @@ export default function SiteFooter() {
               <PiPhone aria-hidden="true" className="shrink-0 text-lg text-white/60" />
               <a href={CONTACT_PHONE_HREF} className="text-body transition hover:text-white">
                 {CONTACT_PHONE}
+              </a>
+            </div>
+            <div className="flex items-center gap-3 text-white/78">
+              <PiPhone aria-hidden="true" className="shrink-0 text-lg text-white/60" />
+              <a href={RECEPTION_PHONE_HREF} className="text-body transition hover:text-white">
+                Reception: {RECEPTION_PHONE}
               </a>
             </div>
           </div>

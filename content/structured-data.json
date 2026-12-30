@@ -21,7 +21,7 @@
         "url": "https://www.apexsharjah.com/home/apex-logo-big.webp"
       },
       "image": "https://www.apexsharjah.com/img/opengraph-image.webp",
-      "telephone": "+971504598701",
+      "telephone": ["+971504598701", "+97167484899"],
       "email": "info@apexsharjah.com",
       "address": {
         "@type": "PostalAddress",
@@ -31,13 +31,20 @@
         "addressCountry": "AE"
       },
       "areaServed": { "@type": "City", "name": "Sharjah" },
-      "contactPoint": {
-        "@type": "ContactPoint",
-        "contactType": "admissions",
-        "telephone": "+971504598701",
-        "email": "info@apexsharjah.com",
-        "availableLanguage": "English"
-      },
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "contactType": "admissions",
+          "telephone": "+971504598701",
+          "email": "info@apexsharjah.com",
+          "availableLanguage": "English"
+        },
+        {
+          "@type": "ContactPoint",
+          "contactType": "reception",
+          "telephone": "+97167484899"
+        }
+      ],
       "parentOrganization": {
         "@type": "EducationalOrganization",
         "name": "NIMS Group UAE",

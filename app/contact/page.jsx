@@ -11,7 +11,10 @@ import ContactPageForm from "@/components/forms/ContactPageForm"
 import {
   ADMISSIONS_EMAIL,
   CONTACT_PHONE,
+  CONTACT_PHONE_HREF,
   GENERAL_EMAIL,
+  RECEPTION_PHONE,
+  RECEPTION_PHONE_HREF,
 } from "@/lib/contactDetails"
 import { createPageMetadata, PAGE_SEO } from "@/lib/seo"
 
@@ -21,8 +24,11 @@ const contactItems = [
   {
     title: "Call Us",
     Icon: PiPhoneFill,
+    phones: [
+      { label: CONTACT_PHONE, href: CONTACT_PHONE_HREF },
+      { label: `Reception: ${RECEPTION_PHONE}`, href: RECEPTION_PHONE_HREF },
+    ],
     lines: [
-      CONTACT_PHONE,
       "Monday to Thursday 7:00 AM - 3:00 PM",
       "Saturday and Sunday 8:00 AM - 1:00 PM",
     ],
@@ -128,6 +134,13 @@ export default function ContactPage() {
                         </div>
                       ) : (
                         <div className="mt-4 space-y-2 text-sm leading-6 text-slate-800">
+                          {item.phones?.map(({ label, href }) => (
+                            <p key={href}>
+                              <a href={href} className="transition hover:text-[#343195]">
+                                {label}
+                              </a>
+                            </p>
+                          ))}
                           {item.lines.map((line) => (
                             <p key={line}>{line}</p>
                           ))}
