@@ -8,16 +8,19 @@ import {
   CONTACT_PHONE,
   CONTACT_PHONE_HREF,
   GENERAL_EMAIL,
+  RECEPTION_PHONE,
+  RECEPTION_PHONE_HREF,
 } from "@/lib/contactDetails"
+
+const phoneLinks = [
+  { label: CONTACT_PHONE, href: CONTACT_PHONE_HREF },
+  { label: `Reception: ${RECEPTION_PHONE}`, href: RECEPTION_PHONE_HREF },
+]
 
 const menuItems = [
   { label: "Home", href: "/" },
   { label: "About Us", href: "/about" },
-  {
-    label: "Admission",
-    href: "https://bmark.nimsuae.com/bm-school/Docme-UI/online-registration?c2Nob29sX2lk=MjI=",
-    newTab: true,
-  },
+  { label: "Admission", href: "/admission" },
   { label: "School Fees", href: "/school-fees" },
   { label: "Mandatory Disclosure", href: "/mandatory-disclosure" },
   { label: "Career", href: "/career" },
@@ -191,17 +194,21 @@ export default function SiteMenu() {
               </div>
             </div>
 
-            <div className="flex flex-col gap-4 border-b border-slate-200 pb-6 text-sm font-bold text-slate-500 sm:flex-row sm:items-center sm:gap-10">
-              <a href={CONTACT_PHONE_HREF} className="inline-flex items-center gap-3 transition hover:text-[#343195]">
-                <span className="inline-flex size-10 items-center justify-center rounded-full border border-[#343195]/25 text-[#343195]">
-                  <svg viewBox="0 0 24 24" className="size-5" fill="none" aria-hidden="true">
-                    <path d="M8.5 5.5 6.8 3.8a1.8 1.8 0 0 0-2.6 0l-.9.9c-.9.9-.8 2.4.1 3.8a29 29 0 0 0 12.1 12.1c1.4.9 2.9 1 3.8.1l.9-.9a1.8 1.8 0 0 0 0-2.6l-1.7-1.7a1.8 1.8 0 0 0-2.4-.2l-1.1.8a18.5 18.5 0 0 1-7.1-7.1l.8-1.1a1.8 1.8 0 0 0-.2-2.4Z" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" />
-                  </svg>
-                </span>
-                {CONTACT_PHONE}
-              </a>
+            <div className="flex flex-col gap-4 border-b border-slate-200 pb-6 text-sm font-bold text-slate-500 sm:flex-row sm:items-center sm:gap-10 md:flex-col md:items-start md:gap-4 xl:flex-row xl:items-center xl:gap-10">
+              <div className="flex flex-col gap-4">
+                {phoneLinks.map(({ label, href }) => (
+                  <a key={href} href={href} className="inline-flex items-center gap-3 transition hover:text-[#343195]">
+                    <span className="inline-flex size-10 items-center justify-center rounded-full border border-[#343195]/25 text-[#343195]">
+                      <svg viewBox="0 0 24 24" className="size-5" fill="none" aria-hidden="true">
+                        <path d="M8.5 5.5 6.8 3.8a1.8 1.8 0 0 0-2.6 0l-.9.9c-.9.9-.8 2.4.1 3.8a29 29 0 0 0 12.1 12.1c1.4.9 2.9 1 3.8.1l.9-.9a1.8 1.8 0 0 0 0-2.6l-1.7-1.7a1.8 1.8 0 0 0-2.4-.2l-1.1.8a18.5 18.5 0 0 1-7.1-7.1l.8-1.1a1.8 1.8 0 0 0-.2-2.4Z" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" />
+                      </svg>
+                    </span>
+                    {label}
+                  </a>
+                ))}
+              </div>
 
-              <span className="hidden h-8 w-px bg-slate-200 sm:block" />
+              <span className="hidden h-8 w-px bg-slate-200 sm:block md:hidden xl:block" />
 
               <a href={`mailto:${GENERAL_EMAIL}`} className="inline-flex items-center gap-3 transition hover:text-[#343195]">
                 <span className="inline-flex size-10 items-center justify-center rounded-full border border-[#343195]/25 text-[#343195]">

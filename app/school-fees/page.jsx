@@ -4,6 +4,7 @@ import FeeComparison from "@/components/school-fees/FeeComparison"
 import GradeFeesAccordion from "@/components/school-fees/GradeFeesAccordion"
 import SiteFooter from "@/components/layout/SiteFooter"
 import schoolFees from "@/content/school-fees.json"
+import { RECEPTION_PHONE, RECEPTION_PHONE_HREF } from "@/lib/contactDetails"
 import { createPageMetadata } from "@/lib/seo"
 
 const { metadata: feesMetadata, page } = schoolFees
@@ -117,6 +118,13 @@ export default function SchoolFeesPage() {
                 >
                   <PiPhone aria-hidden="true" className="size-5 shrink-0 text-[#081947]" />
                   {page.contact.phone.label}
+                </a>
+                <a
+                  href={RECEPTION_PHONE_HREF}
+                  className="inline-flex min-h-11 items-center gap-2 rounded-md transition hover:text-[#081947] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#334086]"
+                >
+                  <PiPhone aria-hidden="true" className="size-5 shrink-0 text-[#081947]" />
+                  Reception: {RECEPTION_PHONE}
                 </a>
                 <a
                   href={page.contact.email.href}

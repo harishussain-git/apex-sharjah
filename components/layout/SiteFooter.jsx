@@ -2,7 +2,12 @@ import Image from "next/image"
 import Link from "next/link"
 import { FaFacebookF, FaInstagram, FaLinkedinIn } from "react-icons/fa6"
 import { PiArrowUpRight, PiMapPin, PiPhone } from "react-icons/pi"
-import { CONTACT_PHONE, CONTACT_PHONE_HREF } from "@/lib/contactDetails"
+import {
+  CONTACT_PHONE,
+  CONTACT_PHONE_HREF,
+  RECEPTION_PHONE,
+  RECEPTION_PHONE_HREF,
+} from "@/lib/contactDetails"
 
 const socialLinks = [
   {
@@ -27,11 +32,7 @@ const footerLinks = [
     title: "Explore",
     links: [
       { label: "About School", href: "/about" },
-      {
-        label: "Admissions",
-        href: "https://bmark.nimsuae.com/bm-school/Docme-UI/online-registration?c2Nob29sX2lk=MjI=",
-        newTab: true,
-      },
+      { label: "Admissions", href: "/admission" },
     ],
   },
   {
@@ -96,6 +97,12 @@ export default function SiteFooter() {
               <PiPhone aria-hidden="true" className="shrink-0 text-lg text-white/60" />
               <a href={CONTACT_PHONE_HREF} className="text-body transition hover:text-white">
                 {CONTACT_PHONE}
+              </a>
+            </div>
+            <div className="flex items-center gap-3 text-white/78">
+              <PiPhone aria-hidden="true" className="shrink-0 text-lg text-white/60" />
+              <a href={RECEPTION_PHONE_HREF} className="text-body transition hover:text-white">
+                Reception: {RECEPTION_PHONE}
               </a>
             </div>
           </div>

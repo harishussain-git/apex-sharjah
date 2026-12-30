@@ -21,7 +21,7 @@
         "url": "https://www.apexsharjah.com/home/apex-logo-big.webp"
       },
       "image": "https://www.apexsharjah.com/img/opengraph-image.webp",
-      "telephone": "+971504598701",
+      "telephone": ["+971504598701", "+97167484899"],
       "email": "info@apexsharjah.com",
       "address": {
         "@type": "PostalAddress",
