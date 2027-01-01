@@ -258,22 +258,8 @@ export default function AdmissionPage() {
               </Step>
               <Step
                 number={3}
-                details={
-                  <div className="mt-4 space-y-4 font-bold text-[#081947]">
-                    <p>
-                      Parents will be notified by email of the scheduled date and relevant
-                      details of the interview and/or entrance test. Admission decisions will be
-                      made based on the outcome of the assessment process.
-                    </p>
-                    <p>
-                      Parents are advised to retain the registration confirmation number for all
-                      subsequent correspondence and follow-up with the School Office.
-                    </p>
-                  </div>
-                }
               >
-                Once the form is submitted, you may visit the school directly along with your
-                child for the admission process and confirmation.
+                Once the online form is submitted, parents will be notified by phone or email of the interview date and other relevant details.
               </Step>
               <Step
                 number={4}
